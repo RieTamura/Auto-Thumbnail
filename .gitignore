@@ -1,2 +1,7 @@
 node_modules/
 dist/
+# upgrade-emdash の作業指示書
+.emdash/
+# スキルへのリンク（ジャンクション）。手元で作り直す
+.claude/skills/
+.agents/skills/auto-thumbnail-plugin

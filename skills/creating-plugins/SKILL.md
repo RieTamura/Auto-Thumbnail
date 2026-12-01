@@ -1,5 +1,5 @@
 ---
-name: creating-plugins
+name: auto-thumbnail-plugin
 description: Build, test, and publish this sandboxed EmDash plugin. Use for changes to emdash-plugin.jsonc, src/plugin.ts, hooks, routes, capabilities, storage, Block Kit admin UI, bundling, or releases.
 ---
 

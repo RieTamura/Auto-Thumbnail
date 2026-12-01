@@ -1,4 +1,4 @@
 # Agent instructions
 
-Before editing this plugin, read `skills/creating-plugins/SKILL.md` completely. Codex discovers the same directory through `.agents/skills`; Claude discovers it through `.claude/skills` and reads these instructions through `.claude/CLAUDE.md`.
+Before editing this plugin, read `skills/creating-plugins/SKILL.md` completely. It is the project skill `auto-thumbnail-plugin`. Codex discovers it through `.agents/skills/auto-thumbnail-plugin`; Claude discovers it through `.claude/skills/auto-thumbnail-plugin` and reads these instructions through `.claude/CLAUDE.md`. Both are local junctions, not tracked by git. `npx upgrade-emdash@latest` installs the general EmDash skills into `.agents/skills` (tracked, with `skills-lock.json`) and links them from `.claude/skills`; its `creating-plugins` is the general guide, and this project skill takes precedence where they differ.
 Keep `emdash-plugin.jsonc` aligned with the runtime implementation, declare every capability and host the plugin uses, and run the generated validation, typecheck, test, and build scripts after changes.
